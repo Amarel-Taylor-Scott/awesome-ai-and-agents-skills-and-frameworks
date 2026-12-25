@@ -1,0 +1,35 @@
+# awesome-ai-and-agents-skills-and-frameworks
+
+> 1,447 agent skills about AI and agents from 74 repositories, and 40 frameworks and tools for the same subject. Every number here is counted by the programs in tools/ from the files in data/. Nothing is rated by opinion, and nothing was run.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Start here](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md#start-here): Find a skill by the words of your job, then read it before you use it:
+- [Repositories](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md#repositories): Most starred first. The numbers are for the skills of this subject only; stars are those of the whole repository.
+- [Skills by repository](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md#skills-by-repository): Up to 5 skills of each repository, those found in the most collections first. All of them are in all_skills and in data/skills.jsonl.
+- [mattpocock/skills](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md#mattpocockskills): mattpocock/skills: 5 skills, 356,801 stars, licence MIT
+- [obra/superpowers](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md#obrasuperpowers): obra/superpowers: 3 skills, 343,228 stars, licence MIT
+- [affaan-m/ECC](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md#affaan-mecc): affaan-m/ECC: 99 skills, 327,836 stars, licence MIT. All 99
+
+## Parts
+
+- [check-a-skill-before-use](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/skills/check-a-skill-before-use/SKILL.md): Check an agent skill before it is installed or followed, by reading the lines that could do harm.
+- [find-a-skill](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/skills/find-a-skill/SKILL.md): Find an agent skill for a job among thousands that were read and counted, before writing the steps anew.
+- [find.py](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/tools/find.py): Finds a skill by words in data/skills.jsonl. Plain code, standard library only.
+- [look_at.py](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/tools/look_at.py): Prints the lines of a skill that a person should read before using it. Plain code, standard library only. File tools/look_at.py.
+- [make_pages.py](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/tools/make_pages.py): Writes README.md, all_skills/.md and NOTICE.md from the files in data/. Plain code; the same data gives the same pages. File tools/make_pages.py.
+
+## Data and settings
+
+- [about.json](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/data/about.json): Data file data/about.json of awesome-ai-and-agents-skills-and-frameworks. Fields: subject, title, example, day.
+- [frameworks.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/data/frameworks.jsonl): Data file data/frameworks.jsonl of awesome-ai-and-agents-skills-and-frameworks. 40 lines. Fields: repo, stars, licence, pushed, language, description, read, link.
+- [skills.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/data/skills.jsonl): Data file data/skills.jsonl of awesome-ai-and-agents-skills-and-frameworks.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/graph/connections.jsonl): what belongs to what
